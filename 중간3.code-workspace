@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "중간3_저장본",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.watcherExclude": {
+      "**/__pycache__/**": true
+    }
+  }
+}
