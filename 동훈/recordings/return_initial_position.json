@@ -1,0 +1,17 @@
+{
+  "session": "0ea62376ad5643fdada2b7680411c60d",
+  "trip": 1,
+  "state": "DRIVING_TO_DESTINATION",
+  "digest": "5d6615bfdf831fb29d70b0c5919e91ff90a5fbb9a230680fa7137f836acae776",
+  "initial_position_saved": true,
+  "start": {
+    "x": -3.5757915566209704,
+    "y": 2.703513973392546,
+    "heading_deg": -26.088233947753906,
+    "frame_id": "map",
+    "source": "first_drive_command",
+    "captured_monotonic": 1002.307894264
+  },
+  "delivery_arrived": false,
+  "reason": "초기 위치 자동 저장 완료: 배송 주행 중"
+}

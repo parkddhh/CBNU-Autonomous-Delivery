@@ -1,0 +1,102 @@
+{
+  "config_name": "camera_lane_trial_config.json",
+  "calibration_verified": true,
+  "note": "Camera lane-first trial. No curb requirement. Unknown opposing lane remains unknown. Independent IPM fallback is not yet calibrated.",
+  "image_topic": "/camera/image/compressed",
+  "camera_info_topic": "/camera/image/compressed/info",
+  "lidar_topic": "/lidar/points",
+  "map_frame": "map",
+  "base_frame": "base_link",
+  "camera_input_frame": "Camera-1",
+  "camera_optical_frame": "camera_optical",
+  "lidar_sensor_frame": "Lidar3D-2",
+  "saved_lidar_header_frame": "/map",
+  "max_age_s": 0.5,
+  "max_skew_s": 0.12,
+  "collision_step_m": 0.5,
+  "gps_forward_m": 0.942,
+  "gps_left_m": -0.049,
+  "intrinsics": {
+    "source": "/home/a/Downloads/MoraiLauncher_Lin/MoraiLauncher_Lin_Data/SaveFile/Sensor/26.R1.H3/SensorInfo_2015_Kia_K5.json",
+    "width": 640,
+    "height": 480,
+    "fx": 320.0,
+    "fy": 320.0,
+    "cx": 320.0,
+    "cy": 240.0,
+    "distortion": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "mounts_reference_only": {
+    "camera_xyz": [
+      2.926,
+      0.019,
+      0.802
+    ],
+    "lidar_xyz": [
+      1.5,
+      -0.062,
+      1.133
+    ],
+    "note": "Saved simulator mounts, not automatic TF. Camera optical axes differ from body axes; map/base pose is required at acquisition time."
+  },
+  "estimator": {
+    "rear_m": 4.0,
+    "front_m": 35.0,
+    "step_m": 1.0,
+    "uncertainty_m": 0.2,
+    "ground_z": -0.3594,
+    "min_plane_points": 120,
+    "min_ground_per_slice": 8,
+    "minimum_forward_m": 12.0,
+    "curb_height_m": 0.08,
+    "max_ground_residual_m": 0.05,
+    "camera_marks_bound_road": false
+  },
+  "frame_adapter": "recorded_morai",
+  "lidar_wire_frame": "/map",
+  "camera_info_source": "verified_config",
+  "common_entry_file": "/home/a/MORAI_Map_15_Points/routes/common_entry_prepared.json",
+  "recorded_profile": {
+    "lidar_xyz": [
+      1.5,
+      -0.062,
+      1.133
+    ],
+    "camera_xyz": [
+      2.926,
+      0.019,
+      0.802
+    ],
+    "lidar_wire_frame": "/map",
+    "camera_wire_frame": "Camera-1",
+    "evidence": "/home/a/morai_ws/recordings/sensor_calibration_20261109_013742_159654"
+  },
+  "background_perception": true,
+  "obstacle_trigger_mode": "confirmed_cones_or_objects",
+  "use_road_history": true,
+  "camera_road_model_fallback": false,
+  "lane_road_mode": true,
+  "lane_contract": {
+    "two_way_single_lane_each_direction": true,
+    "centerline_crossing_authorized": true,
+    "evidence": "User requested same campus two-way lane crossing as successful fixed-offset trial; three lane markings still require actual observation."
+  },
+  "lane_ipm": {
+    "verified": false,
+    "evidence": "Independent camera-road plane requires separate metric validation; recorded LiDAR plane may be used while available.",
+    "normal_base": [
+      -0.01668187,
+      -0.00451838,
+      0.99985064
+    ],
+    "offset_m": 0.35939617,
+    "height_uncertainty_m": 0.03,
+    "angle_uncertainty_deg": 0.2
+  }
+}
