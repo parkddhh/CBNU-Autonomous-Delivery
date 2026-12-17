@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+*.log
+*.db3
+*.mcap
+/recordings/departure_pose.json
+/recordings/global_path.json
+/recordings/global_path.txt
+/recordings/return_initial_position.json
+/recordings/selected_goal.json
+/validation/hybrid/preview.*/

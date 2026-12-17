@@ -1,0 +1,7 @@
+profile,run,status,started,contacts,elapsed_s,rms_cte_m,max_cte_m,max_speed_kmh,remaining_m
+euclidean,1,completed,True,0,146.43383741378784,0.16181439255454155,0.458,19.85,1.1
+euclidean,2,completed,True,0,145.41692781448364,0.16092477418264856,0.442,19.92,1.5
+bellman_ford,1,"STOP: Command not applied: sent accel=0.00..0.00, brake=0.42..0.62; actual accel=0.394, brake=0.000. Check ExternalCtrl/ROS2 connection and other inputs; restart after fixing",True,0,,0.1965892018543091,0.358,18.64,354.1
+bellman_ford,2,completed,True,0,,0.16645392274424345,0.447,19.76,2.3
+stanley,1,completed,True,0,,0.13630031886638022,0.44,19.67,1.1
+stanley,2,completed,True,0,157.48381638526917,0.1374383093933016,0.442,19.8,1.0

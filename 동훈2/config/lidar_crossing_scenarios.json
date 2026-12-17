@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "world": "chungbuk_uni",
+  "speed_bump_edge_xy": [45.67, 46.28],
+  "scenarios": {
+    "pedestrian": {
+      "kind": "Pedestrian",
+      "model": "Man1",
+      "anchor": {
+        "position": [
+          133.5238494873047,
+          274.6397399902344,
+          14.705034255981445
+        ],
+        "heading_deg": 57.966941833496094,
+        "velocity": [
+          9.71125245996518e-06,
+          3.663127245090436e-06,
+          3.516058086461271e-06
+        ],
+        "brake": 0.0
+      },
+      "start": [
+        143.12280519347212,
+        285.8167844094874,
+        14.0842137077102
+      ],
+      "end": [
+        136.1050831817782,
+        288.6759139236408,
+        14.125469092089446
+      ],
+      "speed_mps": 1.05,
+      "approach_m": 14.0,
+      "approach_s": 5.8,
+      "source": "MORAI crosswalk pavement probe positions",
+      "conflict_xy": [
+        141.00778195141092,
+        286.6784778998281
+      ],
+      "library_station_m": 336.904,
+      "occupied_segment": [
+        [
+          142.42823791503906,
+          286.0997619628906,
+          14.088296890258789
+        ],
+        [
+          137.2626953125,
+          288.20428466796875,
+          14.118663787841797
+        ]
+      ]
+    },
+    "vehicle": {
+      "kind": "Vehicle",
+      "model": "2015_Kia_K5",
+      "anchor": {
+        "position": [
+          169.14273071289062,
+          324.6729431152344,
+          11.293449401855469
+        ],
+        "heading_deg": 54.891944885253906
+      },
+      "route": {
+        "links": ["LINK21", "LINK21__library_1", "LINK39", "LINK83", "LINK83__library_1"],
+        "turn_entry_m": 16.0,
+        "turn_exit_m": 13.0,
+        "approach_length_m": 2.5,
+        "departure_length_m": 22.0
+      },
+      "speed_mps": 2.8,
+      "approach_m": 23.5,
+      "approach_s": 13.5,
+      "minimum_spawn_gap_m": 19.0,
+      "yield_approach_m": 18.0,
+      "ego_yield_stop_gap_m": 14.0,
+      "source": "Follow the right-hand MGeo approach into the junction before connecting to the opposing departure lane",
+      "conflict_xy": [
+        176.83162982151413,
+        338.08432548213125
+      ],
+      "library_station_m": 399.73,
+      "occupied_segment": [
+        [
+          179.47491153568242,
+          338.94012133047784,
+          10.737139426063848
+        ],
+        [
+          174.75876603790303,
+          336.22601322920593,
+          11.062509630539942
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,1836 @@
+{
+  "5": {
+    "classes": {
+      "Cone": {
+        "n": 350,
+        "matched": 196,
+        "correct": 182,
+        "matched_with_recovery": 252,
+        "correct_with_recovery": 238,
+        "accuracy_given_box": 92.86
+      },
+      "Pedestrian": {
+        "n": 813,
+        "matched": 773,
+        "correct": 761,
+        "matched_with_recovery": 773,
+        "correct_with_recovery": 761,
+        "accuracy_given_box": 98.45
+      },
+      "Vehicle": {
+        "n": 140,
+        "matched": 112,
+        "correct": 105,
+        "matched_with_recovery": 112,
+        "correct_with_recovery": 105,
+        "accuracy_given_box": 93.75
+      }
+    },
+    "distances": {
+      "Cone": {
+        "5": {
+          "n": 70,
+          "matched": 70,
+          "correct": 70,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        },
+        "10": {
+          "n": 70,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 14
+        },
+        "15": {
+          "n": 70,
+          "matched": 70,
+          "correct": 63,
+          "accuracy_given_box": 90.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 63
+        },
+        "20": {
+          "n": 70,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 70,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        }
+      },
+      "Pedestrian": {
+        "5": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "10": {
+          "n": 95,
+          "matched": 80,
+          "correct": 80,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 80,
+          "correct_with_recovery": 80
+        },
+        "15": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "20": {
+          "n": 240,
+          "matched": 215,
+          "correct": 203,
+          "accuracy_given_box": 94.42,
+          "matched_with_recovery": 215,
+          "correct_with_recovery": 203
+        },
+        "25": {
+          "n": 288,
+          "matched": 288,
+          "correct": 288,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 288,
+          "correct_with_recovery": 288
+        }
+      },
+      "Vehicle": {
+        "5": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "10": {
+          "n": 28,
+          "matched": 21,
+          "correct": 21,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 21,
+          "correct_with_recovery": 21
+        },
+        "15": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "20": {
+          "n": 28,
+          "matched": 21,
+          "correct": 14,
+          "accuracy_given_box": 66.67,
+          "matched_with_recovery": 21,
+          "correct_with_recovery": 14
+        },
+        "25": {
+          "n": 28,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 14
+        }
+      }
+    },
+    "background": {
+      "fixed": {
+        "n": 120,
+        "boxes": 929,
+        "cone": 9,
+        "ped": 33,
+        "vehicle": 13,
+        "other": 874,
+        "recovery_extras": 0,
+        "fixed_other_total": 136,
+        "fixed_other_matched": 125,
+        "fixed_other_as_cone": 1,
+        "fixed_other_as_ped": 27,
+        "fixed_other_as_vehicle": 4,
+        "named_pct": 5.92,
+        "named_per_frame": 0.458,
+        "named_per_frame_with_recovery": 0.458
+      },
+      "tilted": {
+        "n": 29,
+        "boxes": 276,
+        "cone": 17,
+        "ped": 21,
+        "vehicle": 29,
+        "other": 209,
+        "recovery_extras": 0,
+        "fixed_other_total": 11,
+        "fixed_other_matched": 9,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 1,
+        "fixed_other_as_vehicle": 0,
+        "named_pct": 24.28,
+        "named_per_frame": 2.31,
+        "named_per_frame_with_recovery": 2.31
+      }
+    },
+    "cone_rays": {
+      "5": {
+        "raw_proxy": 3885,
+        "passed": 3857,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "10": {
+        "raw_proxy": 826,
+        "passed": 826,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "15": {
+        "raw_proxy": 462,
+        "passed": 462,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "20": {
+        "raw_proxy": 217,
+        "passed": 196,
+        "frames_with_returns": 56,
+        "frames_with_two_returns": 56,
+        "low_retained_for_review": 0
+      },
+      "25": {
+        "raw_proxy": 161,
+        "passed": 161,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 0
+      }
+    },
+    "timing": {
+      "model_path_ms": {
+        "median": 33.1688389996998,
+        "p95": 39.88541209764662
+      },
+      "with_range_recovery_ms": {
+        "median": 41.08846699818969,
+        "p95": 48.56673130198031
+      }
+    },
+    "confusion": [
+      [
+        182,
+        0,
+        0,
+        14,
+        154
+      ],
+      [
+        0,
+        761,
+        0,
+        12,
+        40
+      ],
+      [
+        0,
+        7,
+        105,
+        0,
+        28
+      ]
+    ]
+  },
+  "10": {
+    "classes": {
+      "Cone": {
+        "n": 350,
+        "matched": 182,
+        "correct": 168,
+        "matched_with_recovery": 252,
+        "correct_with_recovery": 238,
+        "accuracy_given_box": 92.31
+      },
+      "Pedestrian": {
+        "n": 813,
+        "matched": 788,
+        "correct": 776,
+        "matched_with_recovery": 788,
+        "correct_with_recovery": 776,
+        "accuracy_given_box": 98.48
+      },
+      "Vehicle": {
+        "n": 140,
+        "matched": 119,
+        "correct": 112,
+        "matched_with_recovery": 119,
+        "correct_with_recovery": 112,
+        "accuracy_given_box": 94.12
+      }
+    },
+    "distances": {
+      "Cone": {
+        "5": {
+          "n": 70,
+          "matched": 70,
+          "correct": 70,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        },
+        "10": {
+          "n": 70,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 14
+        },
+        "15": {
+          "n": 70,
+          "matched": 70,
+          "correct": 63,
+          "accuracy_given_box": 90.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 63
+        },
+        "20": {
+          "n": 70,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 70,
+          "matched": 0,
+          "correct": 0,
+          "accuracy_given_box": null,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        }
+      },
+      "Pedestrian": {
+        "5": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "10": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "15": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "20": {
+          "n": 240,
+          "matched": 215,
+          "correct": 203,
+          "accuracy_given_box": 94.42,
+          "matched_with_recovery": 215,
+          "correct_with_recovery": 203
+        },
+        "25": {
+          "n": 288,
+          "matched": 288,
+          "correct": 288,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 288,
+          "correct_with_recovery": 288
+        }
+      },
+      "Vehicle": {
+        "5": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "10": {
+          "n": 28,
+          "matched": 21,
+          "correct": 21,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 21,
+          "correct_with_recovery": 21
+        },
+        "15": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "20": {
+          "n": 28,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 28,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 14
+        }
+      }
+    },
+    "background": {
+      "fixed": {
+        "n": 120,
+        "boxes": 1125,
+        "cone": 6,
+        "ped": 36,
+        "vehicle": 11,
+        "other": 1072,
+        "recovery_extras": 0,
+        "fixed_other_total": 136,
+        "fixed_other_matched": 130,
+        "fixed_other_as_cone": 1,
+        "fixed_other_as_ped": 28,
+        "fixed_other_as_vehicle": 7,
+        "named_pct": 4.71,
+        "named_per_frame": 0.442,
+        "named_per_frame_with_recovery": 0.442
+      },
+      "tilted": {
+        "n": 29,
+        "boxes": 285,
+        "cone": 10,
+        "ped": 22,
+        "vehicle": 16,
+        "other": 237,
+        "recovery_extras": 0,
+        "fixed_other_total": 11,
+        "fixed_other_matched": 9,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 1,
+        "fixed_other_as_vehicle": 0,
+        "named_pct": 16.84,
+        "named_per_frame": 1.655,
+        "named_per_frame_with_recovery": 1.655
+      }
+    },
+    "cone_rays": {
+      "5": {
+        "raw_proxy": 3885,
+        "passed": 3752,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 105
+      },
+      "10": {
+        "raw_proxy": 826,
+        "passed": 826,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "15": {
+        "raw_proxy": 462,
+        "passed": 462,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "20": {
+        "raw_proxy": 217,
+        "passed": 98,
+        "frames_with_returns": 42,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 98
+      },
+      "25": {
+        "raw_proxy": 161,
+        "passed": 161,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 0
+      }
+    },
+    "timing": {
+      "model_path_ms": {
+        "median": 35.04261199122993,
+        "p95": 41.54926519695436
+      },
+      "with_range_recovery_ms": {
+        "median": 42.674576994613744,
+        "p95": 50.58145729708485
+      }
+    },
+    "confusion": [
+      [
+        168,
+        0,
+        0,
+        14,
+        168
+      ],
+      [
+        0,
+        776,
+        0,
+        12,
+        25
+      ],
+      [
+        0,
+        7,
+        112,
+        0,
+        21
+      ]
+    ]
+  },
+  "15": {
+    "classes": {
+      "Cone": {
+        "n": 350,
+        "matched": 182,
+        "correct": 168,
+        "matched_with_recovery": 252,
+        "correct_with_recovery": 238,
+        "accuracy_given_box": 92.31
+      },
+      "Pedestrian": {
+        "n": 813,
+        "matched": 788,
+        "correct": 776,
+        "matched_with_recovery": 788,
+        "correct_with_recovery": 776,
+        "accuracy_given_box": 98.48
+      },
+      "Vehicle": {
+        "n": 140,
+        "matched": 126,
+        "correct": 119,
+        "matched_with_recovery": 126,
+        "correct_with_recovery": 119,
+        "accuracy_given_box": 94.44
+      }
+    },
+    "distances": {
+      "Cone": {
+        "5": {
+          "n": 70,
+          "matched": 70,
+          "correct": 70,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        },
+        "10": {
+          "n": 70,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 14
+        },
+        "15": {
+          "n": 70,
+          "matched": 70,
+          "correct": 63,
+          "accuracy_given_box": 90.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 63
+        },
+        "20": {
+          "n": 70,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 70,
+          "matched": 0,
+          "correct": 0,
+          "accuracy_given_box": null,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        }
+      },
+      "Pedestrian": {
+        "5": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "10": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "15": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "20": {
+          "n": 240,
+          "matched": 215,
+          "correct": 203,
+          "accuracy_given_box": 94.42,
+          "matched_with_recovery": 215,
+          "correct_with_recovery": 203
+        },
+        "25": {
+          "n": 288,
+          "matched": 288,
+          "correct": 288,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 288,
+          "correct_with_recovery": 288
+        }
+      },
+      "Vehicle": {
+        "5": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "10": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "15": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "20": {
+          "n": 28,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 28,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 14
+        }
+      }
+    },
+    "background": {
+      "fixed": {
+        "n": 120,
+        "boxes": 1134,
+        "cone": 3,
+        "ped": 31,
+        "vehicle": 8,
+        "other": 1092,
+        "recovery_extras": 0,
+        "fixed_other_total": 136,
+        "fixed_other_matched": 134,
+        "fixed_other_as_cone": 1,
+        "fixed_other_as_ped": 27,
+        "fixed_other_as_vehicle": 5,
+        "named_pct": 3.7,
+        "named_per_frame": 0.35,
+        "named_per_frame_with_recovery": 0.35
+      },
+      "tilted": {
+        "n": 29,
+        "boxes": 261,
+        "cone": 6,
+        "ped": 16,
+        "vehicle": 12,
+        "other": 227,
+        "recovery_extras": 0,
+        "fixed_other_total": 11,
+        "fixed_other_matched": 11,
+        "fixed_other_as_cone": 1,
+        "fixed_other_as_ped": 0,
+        "fixed_other_as_vehicle": 0,
+        "named_pct": 13.03,
+        "named_per_frame": 1.172,
+        "named_per_frame_with_recovery": 1.172
+      }
+    },
+    "cone_rays": {
+      "5": {
+        "raw_proxy": 3885,
+        "passed": 2730,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 1127
+      },
+      "10": {
+        "raw_proxy": 826,
+        "passed": 826,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "15": {
+        "raw_proxy": 462,
+        "passed": 462,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "20": {
+        "raw_proxy": 217,
+        "passed": 56,
+        "frames_with_returns": 28,
+        "frames_with_two_returns": 28,
+        "low_retained_for_review": 140
+      },
+      "25": {
+        "raw_proxy": 161,
+        "passed": 161,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 0
+      }
+    },
+    "timing": {
+      "model_path_ms": {
+        "median": 35.4776390013285,
+        "p95": 42.187814005592365
+      },
+      "with_range_recovery_ms": {
+        "median": 43.22691100242082,
+        "p95": 50.36071100039407
+      }
+    },
+    "confusion": [
+      [
+        168,
+        0,
+        0,
+        14,
+        168
+      ],
+      [
+        0,
+        776,
+        0,
+        12,
+        25
+      ],
+      [
+        0,
+        7,
+        119,
+        0,
+        14
+      ]
+    ]
+  },
+  "17": {
+    "classes": {
+      "Cone": {
+        "n": 350,
+        "matched": 238,
+        "correct": 196,
+        "matched_with_recovery": 308,
+        "correct_with_recovery": 266,
+        "accuracy_given_box": 82.35
+      },
+      "Pedestrian": {
+        "n": 813,
+        "matched": 788,
+        "correct": 776,
+        "matched_with_recovery": 788,
+        "correct_with_recovery": 776,
+        "accuracy_given_box": 98.48
+      },
+      "Vehicle": {
+        "n": 140,
+        "matched": 126,
+        "correct": 119,
+        "matched_with_recovery": 126,
+        "correct_with_recovery": 119,
+        "accuracy_given_box": 94.44
+      }
+    },
+    "distances": {
+      "Cone": {
+        "5": {
+          "n": 70,
+          "matched": 70,
+          "correct": 70,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        },
+        "10": {
+          "n": 70,
+          "matched": 70,
+          "correct": 42,
+          "accuracy_given_box": 60.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 42
+        },
+        "15": {
+          "n": 70,
+          "matched": 70,
+          "correct": 63,
+          "accuracy_given_box": 90.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 63
+        },
+        "20": {
+          "n": 70,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 70,
+          "matched": 0,
+          "correct": 0,
+          "accuracy_given_box": null,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        }
+      },
+      "Pedestrian": {
+        "5": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "10": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "15": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "20": {
+          "n": 240,
+          "matched": 215,
+          "correct": 203,
+          "accuracy_given_box": 94.42,
+          "matched_with_recovery": 215,
+          "correct_with_recovery": 203
+        },
+        "25": {
+          "n": 288,
+          "matched": 288,
+          "correct": 288,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 288,
+          "correct_with_recovery": 288
+        }
+      },
+      "Vehicle": {
+        "5": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "10": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "15": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "20": {
+          "n": 28,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 28,
+          "matched": 14,
+          "correct": 14,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 14
+        }
+      }
+    },
+    "background": {
+      "fixed": {
+        "n": 120,
+        "boxes": 1209,
+        "cone": 2,
+        "ped": 30,
+        "vehicle": 8,
+        "other": 1169,
+        "recovery_extras": 0,
+        "fixed_other_total": 136,
+        "fixed_other_matched": 136,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 27,
+        "fixed_other_as_vehicle": 4,
+        "named_pct": 3.31,
+        "named_per_frame": 0.333,
+        "named_per_frame_with_recovery": 0.333
+      },
+      "tilted": {
+        "n": 29,
+        "boxes": 260,
+        "cone": 5,
+        "ped": 15,
+        "vehicle": 12,
+        "other": 228,
+        "recovery_extras": 0,
+        "fixed_other_total": 11,
+        "fixed_other_matched": 11,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 0,
+        "fixed_other_as_vehicle": 0,
+        "named_pct": 12.31,
+        "named_per_frame": 1.103,
+        "named_per_frame_with_recovery": 1.103
+      }
+    },
+    "cone_rays": {
+      "5": {
+        "raw_proxy": 3885,
+        "passed": 2730,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 1127
+      },
+      "10": {
+        "raw_proxy": 826,
+        "passed": 826,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "15": {
+        "raw_proxy": 462,
+        "passed": 462,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "20": {
+        "raw_proxy": 217,
+        "passed": 56,
+        "frames_with_returns": 28,
+        "frames_with_two_returns": 28,
+        "low_retained_for_review": 140
+      },
+      "25": {
+        "raw_proxy": 161,
+        "passed": 161,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 0
+      }
+    },
+    "timing": {
+      "model_path_ms": {
+        "median": 35.02631800074596,
+        "p95": 41.49092050356557
+      },
+      "with_range_recovery_ms": {
+        "median": 42.666556997573934,
+        "p95": 50.09670830331742
+      }
+    },
+    "confusion": [
+      [
+        196,
+        0,
+        0,
+        42,
+        112
+      ],
+      [
+        0,
+        776,
+        0,
+        12,
+        25
+      ],
+      [
+        0,
+        7,
+        119,
+        0,
+        14
+      ]
+    ]
+  },
+  "20": {
+    "classes": {
+      "Cone": {
+        "n": 350,
+        "matched": 238,
+        "correct": 182,
+        "matched_with_recovery": 308,
+        "correct_with_recovery": 252,
+        "accuracy_given_box": 76.47
+      },
+      "Pedestrian": {
+        "n": 813,
+        "matched": 788,
+        "correct": 776,
+        "matched_with_recovery": 788,
+        "correct_with_recovery": 776,
+        "accuracy_given_box": 98.48
+      },
+      "Vehicle": {
+        "n": 140,
+        "matched": 126,
+        "correct": 112,
+        "matched_with_recovery": 126,
+        "correct_with_recovery": 112,
+        "accuracy_given_box": 88.89
+      }
+    },
+    "distances": {
+      "Cone": {
+        "5": {
+          "n": 70,
+          "matched": 70,
+          "correct": 70,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        },
+        "10": {
+          "n": 70,
+          "matched": 70,
+          "correct": 28,
+          "accuracy_given_box": 40.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 28
+        },
+        "15": {
+          "n": 70,
+          "matched": 70,
+          "correct": 63,
+          "accuracy_given_box": 90.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 63
+        },
+        "20": {
+          "n": 70,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 70,
+          "matched": 0,
+          "correct": 0,
+          "accuracy_given_box": null,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        }
+      },
+      "Pedestrian": {
+        "5": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "10": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "15": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "20": {
+          "n": 240,
+          "matched": 215,
+          "correct": 203,
+          "accuracy_given_box": 94.42,
+          "matched_with_recovery": 215,
+          "correct_with_recovery": 203
+        },
+        "25": {
+          "n": 288,
+          "matched": 288,
+          "correct": 288,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 288,
+          "correct_with_recovery": 288
+        }
+      },
+      "Vehicle": {
+        "5": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "10": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "15": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "20": {
+          "n": 28,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 28,
+          "matched": 14,
+          "correct": 7,
+          "accuracy_given_box": 50.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 7
+        }
+      }
+    },
+    "background": {
+      "fixed": {
+        "n": 120,
+        "boxes": 1212,
+        "cone": 2,
+        "ped": 31,
+        "vehicle": 7,
+        "other": 1172,
+        "recovery_extras": 0,
+        "fixed_other_total": 136,
+        "fixed_other_matched": 135,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 28,
+        "fixed_other_as_vehicle": 4,
+        "named_pct": 3.3,
+        "named_per_frame": 0.333,
+        "named_per_frame_with_recovery": 0.333
+      },
+      "tilted": {
+        "n": 29,
+        "boxes": 263,
+        "cone": 5,
+        "ped": 14,
+        "vehicle": 11,
+        "other": 233,
+        "recovery_extras": 0,
+        "fixed_other_total": 11,
+        "fixed_other_matched": 11,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 1,
+        "fixed_other_as_vehicle": 1,
+        "named_pct": 11.41,
+        "named_per_frame": 1.034,
+        "named_per_frame_with_recovery": 1.034
+      }
+    },
+    "cone_rays": {
+      "5": {
+        "raw_proxy": 3885,
+        "passed": 2730,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 1127
+      },
+      "10": {
+        "raw_proxy": 826,
+        "passed": 784,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 42
+      },
+      "15": {
+        "raw_proxy": 462,
+        "passed": 462,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "20": {
+        "raw_proxy": 217,
+        "passed": 56,
+        "frames_with_returns": 28,
+        "frames_with_two_returns": 28,
+        "low_retained_for_review": 140
+      },
+      "25": {
+        "raw_proxy": 161,
+        "passed": 161,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 0
+      }
+    },
+    "timing": {
+      "model_path_ms": {
+        "median": 34.9432379953214,
+        "p95": 41.192209504515624
+      },
+      "with_range_recovery_ms": {
+        "median": 42.61440599657362,
+        "p95": 49.52727379932184
+      }
+    },
+    "confusion": [
+      [
+        182,
+        14,
+        0,
+        42,
+        112
+      ],
+      [
+        0,
+        776,
+        0,
+        12,
+        25
+      ],
+      [
+        0,
+        14,
+        112,
+        0,
+        14
+      ]
+    ]
+  },
+  "25": {
+    "classes": {
+      "Cone": {
+        "n": 350,
+        "matched": 224,
+        "correct": 196,
+        "matched_with_recovery": 280,
+        "correct_with_recovery": 252,
+        "accuracy_given_box": 87.5
+      },
+      "Pedestrian": {
+        "n": 813,
+        "matched": 777,
+        "correct": 765,
+        "matched_with_recovery": 777,
+        "correct_with_recovery": 765,
+        "accuracy_given_box": 98.46
+      },
+      "Vehicle": {
+        "n": 140,
+        "matched": 126,
+        "correct": 112,
+        "matched_with_recovery": 126,
+        "correct_with_recovery": 112,
+        "accuracy_given_box": 88.89
+      }
+    },
+    "distances": {
+      "Cone": {
+        "5": {
+          "n": 70,
+          "matched": 70,
+          "correct": 70,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        },
+        "10": {
+          "n": 70,
+          "matched": 42,
+          "correct": 42,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 42,
+          "correct_with_recovery": 42
+        },
+        "15": {
+          "n": 70,
+          "matched": 70,
+          "correct": 63,
+          "accuracy_given_box": 90.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 63
+        },
+        "20": {
+          "n": 70,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 70,
+          "matched": 14,
+          "correct": 0,
+          "accuracy_given_box": 0.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 56
+        }
+      },
+      "Pedestrian": {
+        "5": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "10": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "15": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "20": {
+          "n": 240,
+          "matched": 215,
+          "correct": 203,
+          "accuracy_given_box": 94.42,
+          "matched_with_recovery": 215,
+          "correct_with_recovery": 203
+        },
+        "25": {
+          "n": 288,
+          "matched": 277,
+          "correct": 277,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 277,
+          "correct_with_recovery": 277
+        }
+      },
+      "Vehicle": {
+        "5": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "10": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "15": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "20": {
+          "n": 28,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 28,
+          "matched": 14,
+          "correct": 7,
+          "accuracy_given_box": 50.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 7
+        }
+      }
+    },
+    "background": {
+      "fixed": {
+        "n": 120,
+        "boxes": 1215,
+        "cone": 1,
+        "ped": 31,
+        "vehicle": 5,
+        "other": 1178,
+        "recovery_extras": 0,
+        "fixed_other_total": 136,
+        "fixed_other_matched": 133,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 29,
+        "fixed_other_as_vehicle": 2,
+        "named_pct": 3.05,
+        "named_per_frame": 0.308,
+        "named_per_frame_with_recovery": 0.308
+      },
+      "tilted": {
+        "n": 29,
+        "boxes": 269,
+        "cone": 4,
+        "ped": 11,
+        "vehicle": 8,
+        "other": 246,
+        "recovery_extras": 0,
+        "fixed_other_total": 11,
+        "fixed_other_matched": 11,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 1,
+        "fixed_other_as_vehicle": 1,
+        "named_pct": 8.55,
+        "named_per_frame": 0.793,
+        "named_per_frame_with_recovery": 0.793
+      }
+    },
+    "cone_rays": {
+      "5": {
+        "raw_proxy": 3885,
+        "passed": 1757,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 2100
+      },
+      "10": {
+        "raw_proxy": 826,
+        "passed": 504,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 322
+      },
+      "15": {
+        "raw_proxy": 462,
+        "passed": 462,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 0
+      },
+      "20": {
+        "raw_proxy": 217,
+        "passed": 56,
+        "frames_with_returns": 28,
+        "frames_with_two_returns": 28,
+        "low_retained_for_review": 140
+      },
+      "25": {
+        "raw_proxy": 161,
+        "passed": 161,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 0
+      }
+    },
+    "timing": {
+      "model_path_ms": {
+        "median": 35.448962000373285,
+        "p95": 42.32538389987894
+      },
+      "with_range_recovery_ms": {
+        "median": 43.11909800162539,
+        "p95": 50.352765605202876
+      }
+    },
+    "confusion": [
+      [
+        196,
+        14,
+        0,
+        14,
+        126
+      ],
+      [
+        0,
+        765,
+        0,
+        12,
+        36
+      ],
+      [
+        0,
+        14,
+        112,
+        0,
+        14
+      ]
+    ]
+  },
+  "30": {
+    "classes": {
+      "Cone": {
+        "n": 350,
+        "matched": 224,
+        "correct": 196,
+        "matched_with_recovery": 280,
+        "correct_with_recovery": 252,
+        "accuracy_given_box": 87.5
+      },
+      "Pedestrian": {
+        "n": 813,
+        "matched": 765,
+        "correct": 753,
+        "matched_with_recovery": 765,
+        "correct_with_recovery": 753,
+        "accuracy_given_box": 98.43
+      },
+      "Vehicle": {
+        "n": 140,
+        "matched": 126,
+        "correct": 112,
+        "matched_with_recovery": 126,
+        "correct_with_recovery": 112,
+        "accuracy_given_box": 88.89
+      }
+    },
+    "distances": {
+      "Cone": {
+        "5": {
+          "n": 70,
+          "matched": 70,
+          "correct": 70,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 70
+        },
+        "10": {
+          "n": 70,
+          "matched": 42,
+          "correct": 42,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 42,
+          "correct_with_recovery": 42
+        },
+        "15": {
+          "n": 70,
+          "matched": 70,
+          "correct": 63,
+          "accuracy_given_box": 90.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 63
+        },
+        "20": {
+          "n": 70,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 70,
+          "matched": 14,
+          "correct": 0,
+          "accuracy_given_box": 0.0,
+          "matched_with_recovery": 70,
+          "correct_with_recovery": 56
+        }
+      },
+      "Pedestrian": {
+        "5": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "10": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "15": {
+          "n": 95,
+          "matched": 95,
+          "correct": 95,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 95,
+          "correct_with_recovery": 95
+        },
+        "20": {
+          "n": 240,
+          "matched": 215,
+          "correct": 203,
+          "accuracy_given_box": 94.42,
+          "matched_with_recovery": 215,
+          "correct_with_recovery": 203
+        },
+        "25": {
+          "n": 288,
+          "matched": 265,
+          "correct": 265,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 265,
+          "correct_with_recovery": 265
+        }
+      },
+      "Vehicle": {
+        "5": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "10": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "15": {
+          "n": 28,
+          "matched": 28,
+          "correct": 28,
+          "accuracy_given_box": 100.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 28
+        },
+        "20": {
+          "n": 28,
+          "matched": 28,
+          "correct": 21,
+          "accuracy_given_box": 75.0,
+          "matched_with_recovery": 28,
+          "correct_with_recovery": 21
+        },
+        "25": {
+          "n": 28,
+          "matched": 14,
+          "correct": 7,
+          "accuracy_given_box": 50.0,
+          "matched_with_recovery": 14,
+          "correct_with_recovery": 7
+        }
+      }
+    },
+    "background": {
+      "fixed": {
+        "n": 120,
+        "boxes": 1046,
+        "cone": 0,
+        "ped": 31,
+        "vehicle": 3,
+        "other": 1012,
+        "recovery_extras": 0,
+        "fixed_other_total": 136,
+        "fixed_other_matched": 128,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 28,
+        "fixed_other_as_vehicle": 1,
+        "named_pct": 3.25,
+        "named_per_frame": 0.283,
+        "named_per_frame_with_recovery": 0.283
+      },
+      "tilted": {
+        "n": 29,
+        "boxes": 247,
+        "cone": 2,
+        "ped": 13,
+        "vehicle": 7,
+        "other": 225,
+        "recovery_extras": 0,
+        "fixed_other_total": 11,
+        "fixed_other_matched": 11,
+        "fixed_other_as_cone": 0,
+        "fixed_other_as_ped": 1,
+        "fixed_other_as_vehicle": 1,
+        "named_pct": 8.91,
+        "named_per_frame": 0.759,
+        "named_per_frame_with_recovery": 0.759
+      }
+    },
+    "cone_rays": {
+      "5": {
+        "raw_proxy": 3885,
+        "passed": 1736,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 2121
+      },
+      "10": {
+        "raw_proxy": 826,
+        "passed": 504,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 322
+      },
+      "15": {
+        "raw_proxy": 462,
+        "passed": 448,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 70,
+        "low_retained_for_review": 14
+      },
+      "20": {
+        "raw_proxy": 217,
+        "passed": 56,
+        "frames_with_returns": 28,
+        "frames_with_two_returns": 28,
+        "low_retained_for_review": 140
+      },
+      "25": {
+        "raw_proxy": 161,
+        "passed": 161,
+        "frames_with_returns": 70,
+        "frames_with_two_returns": 42,
+        "low_retained_for_review": 0
+      }
+    },
+    "timing": {
+      "model_path_ms": {
+        "median": 34.27085099974647,
+        "p95": 40.66037769953254
+      },
+      "with_range_recovery_ms": {
+        "median": 42.18194100394612,
+        "p95": 48.854006305191426
+      }
+    },
+    "confusion": [
+      [
+        196,
+        14,
+        0,
+        14,
+        126
+      ],
+      [
+        0,
+        753,
+        0,
+        12,
+        48
+      ],
+      [
+        0,
+        14,
+        112,
+        0,
+        14
+      ]
+    ]
+  }
+}

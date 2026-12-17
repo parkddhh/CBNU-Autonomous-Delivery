@@ -1,0 +1,8 @@
+{
+  "old_match": 0.28888888888888886,
+  "updated_match": 1.0,
+  "extra_points": 28610,
+  "before": "LiDAR yield: Vehicle inside stopping distance",
+  "after": "Reference path clear",
+  "occupied_lane": "LiDAR yield: measured occupancy inside stopping distance"
+}

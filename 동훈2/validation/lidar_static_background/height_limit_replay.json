@@ -1,0 +1,19 @@
+{
+  "porter_false_static_live": {
+    "states": {
+      "FOLLOW": 22
+    },
+    "highest_cluster_m": 1.845
+  },
+  "porter_false_static_second": {
+    "states": {
+      "FOLLOW": 22
+    },
+    "highest_cluster_m": 1.809
+  },
+  "vehicle_replay": {
+    "original": 24,
+    "height_limit": 24,
+    "frames": 24
+  }
+}

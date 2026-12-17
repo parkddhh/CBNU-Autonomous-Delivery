@@ -1,0 +1,343 @@
+{
+  "frames": 451,
+  "held_out_sessions": [
+    "C6mjHj",
+    "classes_test.vvic1r9r",
+    "classes_test.xgxk16do",
+    "ped_test.1cx1glqr",
+    "ped_test.fv393ksg"
+  ],
+  "neighbourhood_m": 0.24,
+  "settings": {
+    "8 cm": {
+      "classes": {
+        "Cone": {
+          "total": 350,
+          "detected": 238,
+          "correctly_classified": 196,
+          "center_error_median_m": 0.2541820558984669,
+          "paired_frames": 238,
+          "paired_error_median_m": [
+            0.2541820558984669,
+            0.2541820558984669
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              70,
+              70
+            ],
+            "10": [
+              70,
+              70
+            ],
+            "15": [
+              70,
+              70
+            ],
+            "20": [
+              28,
+              70
+            ],
+            "25": [
+              0,
+              70
+            ]
+          }
+        },
+        "Pedestrian": {
+          "total": 813,
+          "detected": 788,
+          "correctly_classified": 776,
+          "center_error_median_m": 0.35731555750111804,
+          "paired_frames": 788,
+          "paired_error_median_m": [
+            0.35731555750111804,
+            0.35731555750111804
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              95,
+              95
+            ],
+            "10": [
+              95,
+              95
+            ],
+            "15": [
+              95,
+              95
+            ],
+            "20": [
+              215,
+              240
+            ],
+            "25": [
+              288,
+              288
+            ]
+          }
+        },
+        "Vehicle": {
+          "total": 140,
+          "detected": 126,
+          "correctly_classified": 119,
+          "center_error_median_m": 1.245578366639125,
+          "paired_frames": 126,
+          "paired_error_median_m": [
+            1.245578366639125,
+            1.245578366639125
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              28,
+              28
+            ],
+            "10": [
+              28,
+              28
+            ],
+            "15": [
+              28,
+              28
+            ],
+            "20": [
+              28,
+              28
+            ],
+            "25": [
+              14,
+              28
+            ]
+          }
+        }
+      },
+      "background_frames": 120,
+      "background_boxes": 1166,
+      "background_named": 187,
+      "frame_processing_median_ms": 55.171079991851,
+      "frame_processing_p95_ms": 96.92630200879648,
+      "detection_and_box_median_ms": 8.941209991462529,
+      "dilation_cells": 3
+    },
+    "4 cm": {
+      "classes": {
+        "Cone": {
+          "total": 350,
+          "detected": 238,
+          "correctly_classified": 196,
+          "center_error_median_m": 0.2541820558984669,
+          "paired_frames": 238,
+          "paired_error_median_m": [
+            0.2541820558984669,
+            0.2541820558984669
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              70,
+              70
+            ],
+            "10": [
+              70,
+              70
+            ],
+            "15": [
+              70,
+              70
+            ],
+            "20": [
+              28,
+              70
+            ],
+            "25": [
+              0,
+              70
+            ]
+          }
+        },
+        "Pedestrian": {
+          "total": 813,
+          "detected": 788,
+          "correctly_classified": 776,
+          "center_error_median_m": 0.35731555750111804,
+          "paired_frames": 788,
+          "paired_error_median_m": [
+            0.35731555750111804,
+            0.35731555750111804
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              95,
+              95
+            ],
+            "10": [
+              95,
+              95
+            ],
+            "15": [
+              95,
+              95
+            ],
+            "20": [
+              215,
+              240
+            ],
+            "25": [
+              288,
+              288
+            ]
+          }
+        },
+        "Vehicle": {
+          "total": 140,
+          "detected": 126,
+          "correctly_classified": 112,
+          "center_error_median_m": 1.245578366639125,
+          "paired_frames": 126,
+          "paired_error_median_m": [
+            1.245578366639125,
+            1.245578366639125
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              28,
+              28
+            ],
+            "10": [
+              28,
+              28
+            ],
+            "15": [
+              28,
+              28
+            ],
+            "20": [
+              28,
+              28
+            ],
+            "25": [
+              14,
+              28
+            ]
+          }
+        }
+      },
+      "background_frames": 120,
+      "background_boxes": 1171,
+      "background_named": 186,
+      "frame_processing_median_ms": 57.45022802148014,
+      "frame_processing_p95_ms": 105.36130900436547,
+      "detection_and_box_median_ms": 11.435542983235791,
+      "dilation_cells": 6
+    },
+    "2 cm": {
+      "classes": {
+        "Cone": {
+          "total": 350,
+          "detected": 238,
+          "correctly_classified": 196,
+          "center_error_median_m": 0.2541820558984669,
+          "paired_frames": 238,
+          "paired_error_median_m": [
+            0.2541820558984669,
+            0.2541820558984669
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              70,
+              70
+            ],
+            "10": [
+              70,
+              70
+            ],
+            "15": [
+              70,
+              70
+            ],
+            "20": [
+              28,
+              70
+            ],
+            "25": [
+              0,
+              70
+            ]
+          }
+        },
+        "Pedestrian": {
+          "total": 813,
+          "detected": 788,
+          "correctly_classified": 776,
+          "center_error_median_m": 0.35731555750111804,
+          "paired_frames": 788,
+          "paired_error_median_m": [
+            0.35731555750111804,
+            0.35731555750111804
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              95,
+              95
+            ],
+            "10": [
+              95,
+              95
+            ],
+            "15": [
+              95,
+              95
+            ],
+            "20": [
+              215,
+              240
+            ],
+            "25": [
+              288,
+              288
+            ]
+          }
+        },
+        "Vehicle": {
+          "total": 140,
+          "detected": 126,
+          "correctly_classified": 112,
+          "center_error_median_m": 1.245578366639125,
+          "paired_frames": 126,
+          "paired_error_median_m": [
+            1.245578366639125,
+            1.245578366639125
+          ],
+          "detected_by_distance_m": {
+            "5": [
+              28,
+              28
+            ],
+            "10": [
+              28,
+              28
+            ],
+            "15": [
+              28,
+              28
+            ],
+            "20": [
+              28,
+              28
+            ],
+            "25": [
+              14,
+              28
+            ]
+          }
+        }
+      },
+      "background_frames": 120,
+      "background_boxes": 1171,
+      "background_named": 188,
+      "frame_processing_median_ms": 69.66863098205067,
+      "frame_processing_p95_ms": 124.88525049411692,
+      "detection_and_box_median_ms": 22.708845004672185,
+      "dilation_cells": 12
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "input_projected_xy": [
+    151.87455141452259,
+    359.41783611286326
+  ],
+  "input_heading_deg": 154.38327026367188,
+  "target": {
+    "x": -6.424700658628008,
+    "y": 2.6722840402748833
+  },
+  "results": {
+    "dijkstra": {
+      "length_m": 1512.8194811153326,
+      "link_count": 31,
+      "waypoints": 6487,
+      "expanded_nodes_per_search": [
+        90
+      ],
+      "pipeline_median_ms": 79.4773
+    },
+    "astar": {
+      "length_m": 1512.8194811153326,
+      "link_count": 31,
+      "waypoints": 6487,
+      "expanded_nodes_per_search": [
+        74
+      ],
+      "pipeline_median_ms": 71.316825
+    }
+  },
+  "same_link_ids": true,
+  "same_waypoints": true,
+  "matches_archived_links": true,
+  "matches_archived_waypoint_count": true
+}

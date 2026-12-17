@@ -1,0 +1,16 @@
+{
+  "route_length_m": 435.51,
+  "aligned_scans": 721,
+  "duration_s": 451.7,
+  "scan_spacing_m": {
+    "median": 0.6,
+    "max": 0.72
+  },
+  "surveyed_xy_with_same_heading_m": 435.51,
+  "first_route_station_m": 0.0,
+  "last_route_station_m": 434.33,
+  "maximum_along_route_gap_m": 0.87,
+  "maximum_route_lateral_offset_m": 0.38,
+  "viewpoints": 717,
+  "stable_voxels": 28894
+}

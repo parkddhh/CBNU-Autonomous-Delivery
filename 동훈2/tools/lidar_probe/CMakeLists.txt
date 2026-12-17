@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(lidar_probe)
+find_package(ament_cmake REQUIRED)
+find_package(rclcpp REQUIRED)
+find_package(sensor_msgs REQUIRED)
+add_executable(probe probe.cpp)
+ament_target_dependencies(probe rclcpp sensor_msgs)

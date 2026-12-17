@@ -1,0 +1,20 @@
+{
+  "trigger": {
+    "link": "LINK94",
+    "start_index": 266,
+    "end_index": 286,
+    "lateral_tolerance_m": 1.5,
+    "heading_tolerance_deg": 30,
+    "min_speed_mps": 0.3
+  },
+  "spawn": {
+    "link": "LINK87",
+    "index": 208,
+    "destination_index": 350,
+    "heading_deg": null,
+    "z_offset_m": 0.0,
+    "model": null,
+    "speed_kmh": 10,
+    "clearance_m": 8
+  }
+}

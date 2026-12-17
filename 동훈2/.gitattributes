@@ -1,0 +1,2 @@
+validation/**/*.csv text eol=lf
+porter_ui/dist/assets/* -diff

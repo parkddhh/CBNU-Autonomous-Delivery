@@ -1,0 +1,47 @@
+[
+  {
+    "link_id": "LINK4",
+    "xy": [
+      9.416,
+      631.848
+    ],
+    "before_m": 4,
+    "after_m": 5,
+    "slow_approach_m": 3,
+    "speed_limit_kmh": 10
+  },
+  {
+    "link_id": "LINK105",
+    "xy": [
+      3.768,
+      547.49
+    ],
+    "before_m": 4,
+    "after_m": 5,
+    "slow_approach_m": 3,
+    "speed_limit_kmh": 10
+  },
+  {
+    "link_id": "LINK83__library_1",
+    "xy": [
+      133.984,
+      280.655
+    ],
+    "before_m": 4,
+    "after_m": 5,
+    "slow_approach_m": 3,
+    "speed_limit_kmh": 10
+  },
+  {
+    "link_id": "LINK12",
+    "xy": [
+      278.6275362657944,
+      497.8601687049685
+    ],
+    "before_m": 9,
+    "after_m": 6,
+    "slow_approach_m": 4,
+    "speed_limit_kmh": 5,
+    "match_distance_m": 0.55
+  }
+]

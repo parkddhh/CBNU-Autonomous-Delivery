@@ -1,0 +1,124 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 22; 29; 38
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/MarkerArray
+      Name: LiDAR obstacle boxes
+      Enabled: true
+      Topic:
+        Value: /porter2/lidar/boxes
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 2
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Live lattice - green selected - cyan valid - red rejected - blue measured road
+      Enabled: true
+      Topic:
+        Value: /lattice/debug
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+    - Class: rviz_default_plugins/Grid
+      Name: Metres
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 80
+      Reference Frame: porter_hdl32
+      Alpha: 0.15
+    - Class: rviz_default_plugins/PointCloud2
+      Name: HDL32 intensity
+      Enabled: true
+      Topic:
+        Value: /porter2/lidar/points
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 1
+      Filter size: 2
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0
+      Position Transformer: XYZ
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Autocompute Intensity Bounds: false
+      Min Intensity: 0
+      Max Intensity: 100
+      Use rainbow: true
+    - Class: rviz_default_plugins/Axes
+      Name: HDL32 axes
+      Reference Frame: porter_hdl32
+      Length: 2
+      Radius: 0.08
+      Enabled: true
+    - Class: rviz_default_plugins/Path
+      Name: Global path (yellow)
+      Enabled: true
+      Topic:
+        Value: /global_path
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+      Color: 255; 224; 102
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.12
+      Buffer Length: 1
+    - Class: rviz_default_plugins/Path
+      Name: Local path (green)
+      Enabled: true
+      Topic:
+        Value: /local_path
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+      Color: 80; 255; 120
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.12
+      Buffer Length: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: MGeo roads
+      Enabled: true
+      Topic:
+        Value: /mgeo/markers
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+    - Class: rviz_default_plugins/Marker
+      Name: GPS position (green)
+      Enabled: true
+      Topic:
+        Value: /mgeo/vehicle
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 10
+    - Class: rviz_default_plugins/Marker
+      Name: Destination (orange)
+      Enabled: true
+      Topic:
+        Value: /mgeo/goal
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Follow vehicle - local planning
+      Target Frame: porter_hdl32
+      Angle: 0
+      Scale: 23
+      X: 0
+      Y: 0
+Window Geometry:
+  Width: 1200
+  Height: 900

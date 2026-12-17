@@ -1,0 +1,25 @@
+{
+  "saved_utc_time": "2024-04-29 09:42:05.741047",
+  "mgeo_file_hash": "{'crosswalk_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'crosswalk_set.json.meta': '744be72edd7ee73cfe0ec2f8905bdc7d4bb6d034a9ee170f9c50d41d45b274de', 'global_info.json.meta': '257ba99314b8b10a867f28242c80ca3fc94678090db5b72430531a5cdcea9648', 'intersection_controller_data.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'intersection_controller_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'intersection_controller_set.json.meta': '95616c77afc8c2cf3ecd6a33e957d47a7a59bf97474d506ff6afe897aa4d09f2', 'junction_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'lane_boundary_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'lane_boundary_set.json.meta': 'cffa6438b8b0860c0aad557bfe2371f59f6585793f0a082fc65792dc5e001316', 'lane_node_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'lane_node_set.json.meta': '9464588b64d29ba99ecfbc7dacae031e863381c6ccf5e81e1c827b957f5dc82a', 'link_set.json': '87f4a899db04f180f72a5c4fe98e149bfd5f9f79c9202eede33d1790b01d27b2', 'link_set.json.meta': '57b4c6f3ae4ed94605cd4cb94f70179ad4f74240681e599b87804554de46f54e', 'node_set.json': 'c4e5975a9e3bad4b7d54a3dab1d8863f8e993078f7ae8fdaaec55cd30ea0c9cc', 'node_set.json.meta': 'b4e9d63151529c4b3f161cc299b2e7eb257c71b9d3dd12e155cfdde0e697eac8', 'object_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'parking_space_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'parking_space_set.json.meta': 'd5c3ea243350f091254f7458bd732e30ebcaced30675067bf08fdb3f8ab08208', 'road_polygon_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'road_polygon_set.json.meta': 'dcc4aeb998af055a1e0e6409b9e5543eefc8015a743a285d8c1a44e17969d10b', 'road_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'singlecrosswalk_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'singlecrosswalk_set.json.meta': 'f3aa104b4c93976014971e22131e0c83b71ef79cab5f4abd2aae921487113d9a', 'surface_marking_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'surface_marking_set.json.meta': '2a418d28747251e80ffe8fffbf2fd646d9ecf71805ed3854948caebee7f540fc', 'synced_traffic_light_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'synced_traffic_light_set.json.meta': '3dc0959c7391a7eb24aeffaa7eb7bdd4abedc90032f8f97cbdb0c00fdda8ee02', 'traffic_light_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'traffic_light_set.json.meta': 'f3396fbb00caa8e9853034ec35b879fae1e83806ab69b88af211e7e5b34d90b8', 'traffic_sign_set.json': '4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945', 'traffic_sign_set.json.meta': '006cdad9a1850a9aa1f94fc4609149a818ffffc89f549338e2b4d5b05c68b627'}",
+  "maj_ver": 2,
+  "min_ver": 7,
+  "global_coordinate_system": "+proj=utm +zone=52 +ellps=WGS84 +units=m +no_defs",
+  "workspace_coordinate_system": "+proj=utm +zone=52 +ellps=WGS84 +units=m +no_defs",
+  "local_origin_in_global": [
+    361933.394759,
+    4054319.936238,
+    0.0
+  ],
+  "workspace_origin": [
+    0,
+    0,
+    0
+  ],
+  "lane_change_link_included": false,
+  "traffic_dir": "",
+  "country": "",
+  "road_type": "",
+  "road_type_def": "",
+  "data_source": "",
+  "license": "MORAI Inc."
+}

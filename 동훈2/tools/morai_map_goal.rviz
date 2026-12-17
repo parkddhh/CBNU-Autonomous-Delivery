@@ -1,0 +1,117 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Tool Properties
+    Name: Tool Properties
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 30; 30; 30
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Marker
+      Name: Goal drive vehicle (actual scale)
+      Enabled: true
+      Topic:
+        Value: /goal_drive/vehicle
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+    - Class: rviz_default_plugins/Path
+      Name: Lattice selected path (green)
+      Enabled: true
+      Topic:
+        Value: /lattice/selected_path
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+      Color: 70; 255; 140
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.4
+      Buffer Length: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: 8 lattice candidates (cyan valid - red rejected - grey right excluded)
+      Enabled: true
+      Topic:
+        Value: /lattice/candidates
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Lattice obstacle footprints
+      Enabled: true
+      Topic:
+        Value: /lattice/objects
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+    - Class: rviz_default_plugins/Path
+      Name: Global path (yellow)
+      Enabled: true
+      Topic:
+        Value: /global_path
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+      Color: 255; 224; 102
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.12
+      Buffer Length: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Verified drivable area boundaries
+      Enabled: true
+      Topic:
+        Value: /lattice/drivable_area
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 20
+      Plane Cell Count: 100
+    - Class: rviz_default_plugins/MarkerArray
+      Name: MGeo roads
+      Enabled: true
+      Topic:
+        Value: /mgeo/markers
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+    - Class: rviz_default_plugins/Marker
+      Name: GPS position (green)
+      Enabled: true
+      Topic:
+        Value: /mgeo/vehicle
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 10
+    - Class: rviz_default_plugins/Marker
+      Name: Destination (orange)
+      Enabled: true
+      Topic:
+        Value: /mgeo/goal
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/SetGoal
+      Topic: /goal_pose
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Campus top view
+      Target Frame: map
+      Angle: 0
+      Scale: 0.8
+      X: 110
+      Y: 335
+Window Geometry:
+  Width: 1200
+  Height: 1000

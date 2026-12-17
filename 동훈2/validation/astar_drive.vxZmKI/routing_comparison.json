@@ -1,0 +1,137 @@
+{
+  "graph_queries": 208,
+  "reachable": 169,
+  "heuristic_scale": 1.0,
+  "graph_metrics": {
+    "dijkstra": {
+      "median_expanded_nodes": 41,
+      "median_time_us": 45.19482857142857
+    },
+    "astar": {
+      "median_expanded_nodes": 26,
+      "median_time_us": 37.02602857142857
+    }
+  },
+  "entry_routes": [
+    {
+      "name": "도서관",
+      "length_m": 435.5136869494112,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 8,
+      "astar_nodes": 6
+    },
+    {
+      "name": "대학본부",
+      "length_m": 948.5928668143486,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 43,
+      "astar_nodes": 20
+    },
+    {
+      "name": "공동실습실험관",
+      "length_m": 693.211870053595,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 21,
+      "astar_nodes": 10
+    },
+    {
+      "name": "개신문화관",
+      "length_m": 1076.7347084426765,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 52,
+      "astar_nodes": 40
+    },
+    {
+      "name": "도서관2",
+      "length_m": 982.3849526974063,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 37,
+      "astar_nodes": 22
+    },
+    {
+      "name": "사회과학대학",
+      "length_m": 1011.1553374396904,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 45,
+      "astar_nodes": 27
+    },
+    {
+      "name": "경영학관",
+      "length_m": 1132.3814954575562,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 45,
+      "astar_nodes": 27
+    },
+    {
+      "name": "테니스장",
+      "length_m": 930.6030234571102,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 39,
+      "astar_nodes": 21
+    },
+    {
+      "name": "자연과학대학",
+      "length_m": 1402.2838297480878,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 84,
+      "astar_nodes": 62
+    },
+    {
+      "name": "전자정보1관",
+      "length_m": 243.19433494706806,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 2,
+      "astar_nodes": 2
+    },
+    {
+      "name": "합동강의동",
+      "length_m": 285.83081707554237,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 2,
+      "astar_nodes": 2
+    },
+    {
+      "name": "공과대학본관",
+      "length_m": 449.54323985633806,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 7,
+      "astar_nodes": 6
+    },
+    {
+      "name": "123학군단",
+      "length_m": 717.2778596017012,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 24,
+      "astar_nodes": 17
+    },
+    {
+      "name": "학연산공동기술연구원",
+      "length_m": 147.97482261893288,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 1,
+      "astar_nodes": 1
+    },
+    {
+      "name": "의과대학",
+      "length_m": 522.0923709992795,
+      "same_points": true,
+      "same_links": true,
+      "dijkstra_nodes": 13,
+      "astar_nodes": 10
+    }
+  ]
+}

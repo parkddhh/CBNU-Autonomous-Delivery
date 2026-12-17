@@ -1,0 +1,17 @@
+{
+  "dijkstra": {
+    "nodes_scanned": 8,
+    "median_search_us": 8.697,
+    "graph_search_only": true
+  },
+  "astar": {
+    "nodes_scanned": 6,
+    "median_search_us": 8.494,
+    "graph_search_only": true
+  },
+  "bellman-ford": {
+    "nodes_scanned": 626,
+    "median_search_us": 235.363,
+    "graph_search_only": true
+  }
+}

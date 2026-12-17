@@ -1,0 +1,15 @@
+long_udp4 display events/sec 56.20481853648901
+display events per consecutive interval Counter({6: 2402, 7: 258, 5: 182, 4: 1})
+5s windows 60 display min/max 54.6 57.6 writer min/max 9.223466010178319 9.471547518712287
+r 0.47279194290111654
+positions 1
+ego 14364 Hz 47.123173242479005 max ms 65.09486 coverage 0.9999450085848369
+control_udp4 display events/sec 56.35423840822329
+display events per consecutive interval Counter({6: 522, 7: 59, 5: 23})
+5s windows 12 display min/max 55.0 57.6 writer min/max 9.17571962729991 9.392037000875364
+r 0.5682962782271636
+positions 1
+/ctrl_cmd 3896 Hz 59.99949731080984 max ms 27.099876 coverage 0.9995519017214729
+/goal_drive/control_preview 3896 Hz 59.99997931656682 max ms 38.333683 coverage 0.9995438718891878
+ego 3076 Hz 47.36508815998688 max ms 64.086406 coverage 0.9996138612203468
+/lattice/stop 649 Hz 9.999893125524943 max ms 107.977292 coverage 0.997757835302212

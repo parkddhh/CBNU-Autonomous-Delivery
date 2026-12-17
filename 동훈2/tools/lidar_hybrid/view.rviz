@@ -1,0 +1,140 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 22; 29; 38
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Marker
+      Name: MGeo roads
+      Enabled: true
+      Topic:
+        Value: /porter2/lidar_view/mgeo_map
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        Depth: 1
+    - Class: rviz_default_plugins/Path
+      Name: Global Path
+      Enabled: true
+      Topic:
+        Value: /global_path
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+      Color: 255; 224; 102
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 1.45
+      Pose Style: None
+      Buffer Length: 1
+    - Class: rviz_default_plugins/Marker
+      Name: Ego vehicle
+      Enabled: true
+      Topic:
+        Value: /porter2/lidar_view/ego
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Road obstacles
+      Enabled: true
+      Topic:
+        Value: /porter2/classes/boxes
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 2
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Stop collision
+      Enabled: true
+      Topic:
+        Value: /porter2/lidar_view/stop_collision
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Grid connected components
+      Enabled: true
+      Topic:
+        Value: /porter2/lidar_view/grid_components
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 1
+      Style: Points
+      Size (Pixels): 3
+      Color Transformer: RGB8
+      Alpha: 0.9
+      Decay Time: 0
+      Selectable: false
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Raw LiDAR (HDL32)
+      Enabled: true
+      Topic:
+        Value: /porter2/lidar_view/raw_points
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 1
+      Filter size: 2
+      Style: Points
+      Size (Pixels): 1
+      Position Transformer: XYZ
+      Color Transformer: FlatColor
+      Color: 163; 179; 193
+      Alpha: 0.45
+      Decay Time: 0
+      Selectable: false
+    - Class: rviz_default_plugins/Path
+      Name: Lattice selected path
+      Enabled: true
+      Topic:
+        Value: /lattice/selected_path
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+      Color: 74; 240; 141
+      Alpha: 1
+      Line Style: Billboards
+      Line Width: 0.32
+      Offset:
+        Z: 0.20
+      Pose Style: None
+      Buffer Length: 1
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Lattice candidates
+      Enabled: true
+      Topic:
+        Value: /lattice/candidates
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 1
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Campus overview
+      Target Frame: map
+      Angle: 0
+      Scale: 0.82
+      X: 113
+      Y: 336
+    Saved:
+      - Class: rviz_default_plugins/Orbit
+        Name: Follow Ego (3D)
+        Target Frame: porter_hdl32
+        Distance: 24
+        Pitch: 0.92
+        Yaw: 3.65
+        Focal Point:
+          X: 8
+          Y: 0
+          Z: -1
+Window Geometry:
+  Width: 1200
+  Height: 900

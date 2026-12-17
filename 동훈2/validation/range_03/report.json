@@ -1,0 +1,156 @@
+{
+  "distance": {
+    "5": {
+      "samples": 70,
+      "before": 70,
+      "after": 70
+    },
+    "10": {
+      "samples": 70,
+      "before": 70,
+      "after": 70
+    },
+    "15": {
+      "samples": 70,
+      "before": 70,
+      "after": 70
+    },
+    "20": {
+      "samples": 70,
+      "before": 28,
+      "after": 28
+    },
+    "25": {
+      "samples": 70,
+      "before": 64,
+      "after": 70
+    }
+  },
+  "sessions": {
+    "C6mjHj": {
+      "frames": 120,
+      "isolated": 0,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    },
+    "classes_test.vvic1r9r": {
+      "frames": 70,
+      "isolated": 42,
+      "first_frame_only": 6,
+      "previous_two_scan": 36,
+      "unmatched_new": 0
+    },
+    "classes_test.xgxk16do": {
+      "frames": 70,
+      "isolated": 0,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    },
+    "ped_test.1cx1glqr": {
+      "frames": 96,
+      "isolated": 0,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    },
+    "ped_test.fv393ksg": {
+      "frames": 95,
+      "isolated": 0,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    },
+    "C6mjHj_full": {
+      "frames": 1199,
+      "isolated": 1,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    },
+    "1AcF9I": {
+      "frames": 131,
+      "isolated": 0,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    },
+    "Cq8uCw": {
+      "frames": 133,
+      "isolated": 0,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    },
+    "DPI8Fz": {
+      "frames": 211,
+      "isolated": 0,
+      "first_frame_only": 0,
+      "previous_two_scan": 0,
+      "unmatched_new": 0
+    }
+  },
+  "before": [
+    [
+      260,
+      0,
+      0,
+      42,
+      48
+    ],
+    [
+      0,
+      776,
+      0,
+      12,
+      25
+    ],
+    [
+      0,
+      7,
+      119,
+      0,
+      14
+    ],
+    [
+      0,
+      27,
+      4,
+      105,
+      0
+    ]
+  ],
+  "after": [
+    [
+      266,
+      0,
+      0,
+      42,
+      42
+    ],
+    [
+      0,
+      776,
+      0,
+      12,
+      25
+    ],
+    [
+      0,
+      7,
+      119,
+      0,
+      14
+    ],
+    [
+      0,
+      27,
+      4,
+      105,
+      0
+    ]
+  ],
+  "boxes_matched": 308,
+  "boxes_total": 350
+}

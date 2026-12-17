@@ -1,0 +1,166 @@
+{
+  "distance": {
+    "5": {
+      "total": 70,
+      "original": 70,
+      "prior": 70,
+      "first_hits": 70,
+      "confirmed": 70
+    },
+    "10": {
+      "total": 70,
+      "original": 70,
+      "prior": 70,
+      "first_hits": 70,
+      "confirmed": 70
+    },
+    "15": {
+      "total": 70,
+      "original": 70,
+      "prior": 70,
+      "first_hits": 70,
+      "confirmed": 70
+    },
+    "20": {
+      "total": 70,
+      "original": 28,
+      "prior": 28,
+      "first_hits": 28,
+      "confirmed": 28
+    },
+    "25": {
+      "total": 70,
+      "original": 0,
+      "prior": 28,
+      "first_hits": 70,
+      "confirmed": 64
+    }
+  },
+  "original": [
+    [
+      196,
+      0,
+      0,
+      42,
+      112
+    ],
+    [
+      0,
+      776,
+      0,
+      12,
+      25
+    ],
+    [
+      0,
+      7,
+      119,
+      0,
+      14
+    ],
+    [
+      0,
+      27,
+      4,
+      105,
+      0
+    ]
+  ],
+  "prior": [
+    [
+      224,
+      0,
+      0,
+      42,
+      84
+    ],
+    [
+      0,
+      776,
+      0,
+      12,
+      25
+    ],
+    [
+      0,
+      7,
+      119,
+      0,
+      14
+    ],
+    [
+      0,
+      27,
+      4,
+      105,
+      0
+    ]
+  ],
+  "confirmed_matrix": [
+    [
+      260,
+      0,
+      0,
+      42,
+      48
+    ],
+    [
+      0,
+      776,
+      0,
+      12,
+      25
+    ],
+    [
+      0,
+      7,
+      119,
+      0,
+      14
+    ],
+    [
+      0,
+      27,
+      4,
+      105,
+      0
+    ]
+  ],
+  "sessions": {
+    "C6mjHj": {
+      "frames": 120
+    },
+    "classes_test.vvic1r9r": {
+      "frames": 70,
+      "first_hits": 42,
+      "confirmed": 36,
+      "unmatched_confirmed": 0
+    },
+    "classes_test.xgxk16do": {
+      "frames": 70
+    },
+    "ped_test.1cx1glqr": {
+      "frames": 96
+    },
+    "ped_test.fv393ksg": {
+      "frames": 95
+    },
+    "C6mjHj_full": {
+      "frames": 1199,
+      "first_hits": 1,
+      "confirmed": 0,
+      "unmatched_confirmed": 0
+    }
+  },
+  "total_box_matched": 302,
+  "total_samples": 350,
+  "first_confirmation_ms": [
+    112.0,
+    115.0,
+    111.0,
+    108.0,
+    112.0,
+    107.0
+  ],
+  "run_s": 17.044395519995305
+}

@@ -1,0 +1,83 @@
+{
+  "dynamic": {
+    "tag": "dynamic",
+    "arrived": true,
+    "elapsed_s": 147.39860081672668,
+    "n_moving": 128,
+    "max_cte_m": 0.425,
+    "rms_cte_m": 0.15828445517485284,
+    "p95_abs_cte_m": 0.30165,
+    "max_speed_kmh": 20.37,
+    "lookahead_min_m": 2.32,
+    "lookahead_max_m": 8.0,
+    "median_steering_step_per_second": 0.008934819316519058,
+    "stops_by_log_samples": {
+      "Lattice requests stop: STOP: LiDAR yield: waiting for Pedestrian beyond the pedestrian crossing; left offset=0.00 m": 5,
+      "Lattice requests stop: STOP: LiDAR yield: waiting for clear corridor after Pedestrian; left offset=0.00 m": 1,
+      "Lattice requests stop: STOP: LiDAR yield: Vehicle occupying vehicle crossing; left offset=0.00 m": 1,
+      "Lattice requests stop: STOP: LiDAR yield: waiting for Vehicle beyond the vehicle crossing; left offset=0.00 m": 4,
+      "Lattice requests stop: ARRIVED: End of global path; left offset=0.00 m": 1
+    },
+    "last": {
+      "remaining": 2.1,
+      "target": 5.1,
+      "actual": 5.26,
+      "brake_actual": 0.0,
+      "lookahead": 3.96,
+      "mgeo_cte": -0.086,
+      "steer_cmd": -0.061
+    },
+    "final_arrival_feedback": {
+      "target": 0.0,
+      "actual": 0.0,
+      "brake_actual": 1.0
+    }
+  },
+  "fixed": {
+    "tag": "fixed",
+    "arrived": true,
+    "elapsed_s": 163.61654829978943,
+    "n_moving": 139,
+    "max_cte_m": 0.603,
+    "rms_cte_m": 0.14833551314648713,
+    "p95_abs_cte_m": 0.3092,
+    "max_speed_kmh": 19.87,
+    "lookahead_min_m": 3.5,
+    "lookahead_max_m": 3.5,
+    "median_steering_step_per_second": 0.044767323193913536,
+    "stops_by_log_samples": {
+      "Lattice requests stop: STOP: LiDAR yield: waiting for Pedestrian beyond the pedestrian crossing; left offset=0.00 m": 4,
+      "Lattice requests stop: STOP: LiDAR yield: waiting for clear corridor after Pedestrian; left offset=0.00 m": 1,
+      "Lattice requests stop: STOP: LiDAR yield: waiting for Vehicle beyond the vehicle crossing; left offset=0.00 m": 5,
+      "Lattice requests stop: STOP: LiDAR yield: Vehicle inside stopping distance; left offset=0.00 m": 5,
+      "Lattice requests stop: STOP: LiDAR yield: waiting for clear corridor after Vehicle; left offset=0.00 m": 1
+    },
+    "last": {
+      "remaining": 1.3,
+      "target": 3.5,
+      "actual": 5.32,
+      "brake_actual": 0.071,
+      "lookahead": 3.5,
+      "mgeo_cte": -0.062,
+      "steer_cmd": -0.166
+    },
+    "final_arrival_feedback": {
+      "target": 0.0,
+      "actual": 0.0,
+      "brake_actual": 1.0
+    }
+  },
+  "recorded_topics": {
+    "ego": 8135,
+    "raw": 1529,
+    "drive": 9615,
+    "lattice": 1636,
+    "ego_collision": 0,
+    "collision": 8135
+  },
+  "recorded_contact_reports": {
+    "ego_collision": 0,
+    "collision": 0
+  },
+  "lidar_detector_loss_delta": 0
+}

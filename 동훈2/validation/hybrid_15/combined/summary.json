@@ -1,0 +1,100 @@
+{
+  "original_frames": 9748,
+  "total_frames": 9965,
+  "new_frames": 217,
+  "original_coverage_m": 3916.2,
+  "covered_m": 3965.5,
+  "newly_covered_m": 49.4,
+  "reference_length_m": 4868.6,
+  "coverage_percent": 81.45,
+  "trials": [
+    {
+      "run": "native_link40_b",
+      "state": "complete",
+      "reason": null,
+      "sampling_cutoff_ns": null,
+      "raw_scans": 27,
+      "included_scans": 27,
+      "distance_m": 15.95,
+      "maximum_lateral_error_m": 0.351,
+      "maximum_speed_kmh": 4.48
+    },
+    {
+      "run": "native_link40_55",
+      "state": "complete",
+      "reason": null,
+      "sampling_cutoff_ns": null,
+      "raw_scans": 53,
+      "included_scans": 53,
+      "distance_m": 31.16,
+      "maximum_lateral_error_m": 0.364,
+      "maximum_speed_kmh": 4.52
+    },
+    {
+      "run": "native_south",
+      "state": "failed",
+      "reason": "STOP: STALLED: throttle applied but vehicle stationary for 3 seconds; brake hold. Inspect kerb/collision/gear/pause; reset vehicle before restarting control | remaining=? m | target=0.0 km/h | actual=0.24 km/h accel_cmd=0.000 brake_cmd=1.000 accel_actual=0.446 brake_actual=0.000 | loop_dt=0.016s path_age=0.003s bundle_age=0.038s mission_age=0.012s trip=1",
+      "sampling_cutoff_ns": 1797355935561000000,
+      "raw_scans": 64,
+      "included_scans": 63,
+      "distance_m": 36.0,
+      "maximum_lateral_error_m": 0.576,
+      "maximum_speed_kmh": 4.21
+    },
+    {
+      "run": "native_south_climb",
+      "state": "failed",
+      "reason": "Unexpected rearward motion during the survey (-0.14 m/s along heading at 163.73, 321.64)",
+      "sampling_cutoff_ns": null,
+      "raw_scans": 1,
+      "included_scans": 0,
+      "distance_m": 0.06,
+      "maximum_lateral_error_m": 0.076,
+      "maximum_speed_kmh": 0.71
+    },
+    {
+      "run": "native_south_restart07",
+      "state": "failed",
+      "reason": "Unexpected rearward motion during the survey (-0.14 m/s along heading at 163.81, 321.76)",
+      "sampling_cutoff_ns": null,
+      "raw_scans": 1,
+      "included_scans": 0,
+      "distance_m": 0.0,
+      "maximum_lateral_error_m": 0.084,
+      "maximum_speed_kmh": 0.83
+    },
+    {
+      "run": "native_south_restart08",
+      "state": "failed",
+      "reason": "Unexpected rearward motion during the survey (-0.12 m/s along heading at 163.89, 321.86)",
+      "sampling_cutoff_ns": null,
+      "raw_scans": 1,
+      "included_scans": 0,
+      "distance_m": 0.0,
+      "maximum_lateral_error_m": 0.093,
+      "maximum_speed_kmh": 0.65
+    },
+    {
+      "run": "native_north",
+      "state": "failed",
+      "reason": "Unexpected rearward motion during the survey (-0.11 m/s along heading at 29.24, 616.97)",
+      "sampling_cutoff_ns": null,
+      "raw_scans": 1,
+      "included_scans": 0,
+      "distance_m": 0.0,
+      "maximum_lateral_error_m": 0.011,
+      "maximum_speed_kmh": 0.41
+    },
+    {
+      "run": "native_east",
+      "state": "failed",
+      "reason": "STOP: Command not applied: sent accel=0.40..0.42, brake=0.00..0.00; actual accel=0.229, brake=0.000. Check ExternalCtrl/ROS2 connection and other inputs; restart after fixing | remaining=? m | target=0.0 km/h | actual=0.51 km/h accel_cmd=0.000 brake_cmd=1.000 accel_actual=0.229 brake_actual=0.000 | loop_dt=0.017s path_age=0.062s bundle_age=0.069s mission_age=0.072s trip=1",
+      "sampling_cutoff_ns": 1797356375525000000,
+      "raw_scans": 75,
+      "included_scans": 74,
+      "distance_m": 43.02,
+      "maximum_lateral_error_m": 0.086,
+      "maximum_speed_kmh": 3.91
+    }
+  ]
+}

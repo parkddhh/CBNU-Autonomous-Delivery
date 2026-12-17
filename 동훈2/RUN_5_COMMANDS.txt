@@ -1,0 +1,5 @@
+bash /home/a/MORAI_Porter2/run_map.sh
+bash /home/a/MORAI_Porter2/run_rviz.sh
+bash /home/a/MORAI_Porter2/run_lattice.sh
+bash /home/a/MORAI_Porter2/run_npc.sh
+bash /home/a/MORAI_Porter2/run_drive.sh

@@ -1,0 +1,290 @@
+{
+  "classes": [
+    "Cone",
+    "Pedestrian",
+    "Vehicle",
+    "Other"
+  ],
+  "fields": [
+    "long",
+    "short",
+    "height",
+    "log_count",
+    "aspect",
+    "area",
+    "z_span",
+    "z_std",
+    "xy_minor_std",
+    "low_width",
+    "high_width",
+    "vertical_levels",
+    "median_intensity",
+    "max_intensity",
+    "top_fraction",
+    "vertical_span_above_floor",
+    "xy_span",
+    "upper_lower_ratio"
+  ],
+  "train": [
+    396,
+    2183,
+    186,
+    1494
+  ],
+  "sessions": {
+    "train": [
+      "RGbtC2",
+      "Xu8GjM",
+      "classes_train.4yv25cwy",
+      "classes_train._za4ban0",
+      "ped_train.5ygttn90",
+      "ped_train.v0cohq6y",
+      "rvMD9G",
+      "v4YGJ2",
+      "6bPEwI"
+    ],
+    "test": [
+      "C6mjHj",
+      "classes_test.vvic1r9r",
+      "classes_test.xgxk16do",
+      "ped_test.1cx1glqr",
+      "ped_test.fv393ksg"
+    ],
+    "legacy": [
+      "2TGf5n",
+      "qUThG3"
+    ]
+  },
+  "models": {
+    "legacy": [
+      "legacy"
+    ],
+    "test": [
+      "2016_Hyundai_Sonata",
+      "2016_Kia_Soul(EV)",
+      "2017_Kia_Sorento",
+      "Color_Cone",
+      "Girl2",
+      "Man8",
+      "Woman8",
+      "police_m_2"
+    ],
+    "train": [
+      "2013_Hyundai_Porter2",
+      "2015_Kia_K5",
+      "2016_Hyundai_Ioniq",
+      "2016_Hyundai_Santafe",
+      "Boy1",
+      "Girl1",
+      "Man1",
+      "Man2",
+      "Man3",
+      "Man4",
+      "Man5",
+      "Man6",
+      "Man7",
+      "Rubber_Cone",
+      "Woman1",
+      "Woman2",
+      "Woman3",
+      "Woman4",
+      "Woman5",
+      "Woman6",
+      "Woman7",
+      "police1",
+      "worker_f_1",
+      "worker_m_1"
+    ]
+  },
+  "failure_geometry": 9,
+  "removed_shared_features": 24,
+  "legacy_old_pedestrian": 18,
+  "legacy_new": [
+    40,
+    0,
+    0,
+    0
+  ],
+  "actual_rows_prediction_columns_plus_missed": [
+    [
+      196,
+      0,
+      0,
+      42,
+      112
+    ],
+    [
+      0,
+      776,
+      0,
+      12,
+      25
+    ],
+    [
+      0,
+      7,
+      119,
+      0,
+      14
+    ],
+    [
+      0,
+      27,
+      4,
+      105,
+      0
+    ]
+  ],
+  "metrics": {
+    "Cone": {
+      "precision": 1.0,
+      "recall": 0.56,
+      "f1": 0.717948717948718,
+      "distance": {
+        "0": [
+          70,
+          70,
+          70
+        ],
+        "7.5": [
+          42,
+          70,
+          70
+        ],
+        "12.5": [
+          63,
+          70,
+          70
+        ],
+        "17.5": [
+          21,
+          28,
+          70
+        ],
+        "22.5": [
+          0,
+          0,
+          70
+        ],
+        "27.5": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "Pedestrian": {
+      "precision": 0.9580246913580247,
+      "recall": 0.9544895448954489,
+      "f1": 0.9562538508934073,
+      "distance": {
+        "0": [
+          95,
+          95,
+          95
+        ],
+        "7.5": [
+          95,
+          95,
+          95
+        ],
+        "12.5": [
+          95,
+          95,
+          95
+        ],
+        "17.5": [
+          203,
+          215,
+          240
+        ],
+        "22.5": [
+          288,
+          288,
+          288
+        ],
+        "27.5": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "Vehicle": {
+      "precision": 0.967479674796748,
+      "recall": 0.85,
+      "f1": 0.9049429657794678,
+      "distance": {
+        "0": [
+          28,
+          28,
+          28
+        ],
+        "7.5": [
+          28,
+          28,
+          28
+        ],
+        "12.5": [
+          28,
+          28,
+          28
+        ],
+        "17.5": [
+          21,
+          28,
+          28
+        ],
+        "22.5": [
+          14,
+          14,
+          28
+        ],
+        "27.5": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "Other": {
+      "precision": 0.660377358490566,
+      "recall": 0.7720588235294118,
+      "f1": 0.711864406779661,
+      "distance": {
+        "0": [
+          6,
+          11,
+          11
+        ],
+        "7.5": [
+          14,
+          19,
+          19
+        ],
+        "12.5": [
+          11,
+          18,
+          18
+        ],
+        "17.5": [
+          10,
+          16,
+          16
+        ],
+        "22.5": [
+          41,
+          45,
+          45
+        ],
+        "27.5": [
+          23,
+          27,
+          27
+        ]
+      }
+    }
+  },
+  "distance_key": "lower bound metres; [correct, matched, total]",
+  "limits": "Other is weakly labelled per detected cluster only. Precision excludes unmatched proposals. Repeated stationary frames, same simulator map. Votes are uncalibrated."
+}

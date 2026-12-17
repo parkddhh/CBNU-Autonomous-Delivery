@@ -1,0 +1,9 @@
+profile,run,status,started,contacts,elapsed_s,rms_cte_m,max_cte_m,max_speed_kmh,remaining_m
+fixed_pp,1,completed,True,0,156.3499755859375,0.14860379186454745,0.577,19.95,1.3
+fixed_pp,2,completed,True,0,,0.1509524676247937,0.593,19.11,2.0
+fixed_pp,3,"STOP: Command not applied: sent accel=0.00..0.00, brake=1.00..1.00; actual accel=0.305, brake=0.000. Check ExternalCtrl/ROS2 connection and other inputs; restart after fixing",True,0,,0.49605338071798194,1.6,6.4,408.1
+fixed_pp,4,completed,True,0,164.56629729270935,0.1500423441431492,0.593,19.8,1.6
+fixed_pp,5,completed,True,0,163.43231010437012,0.1534857807488574,0.602,18.97,1.6
+astar,1,completed,True,0,143.38509917259216,0.16033635280792072,0.445,19.75,2.1
+astar,2,completed,True,0,146.43408465385437,0.1612431284014699,0.441,19.73,1.1
+dbscan,1,completed,True,0,155.55881571769714,0.16175605985793348,0.438,19.69,1.7

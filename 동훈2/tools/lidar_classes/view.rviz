@@ -1,0 +1,59 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: porter_hdl32
+    Background Color: 22; 29; 38
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/MarkerArray
+      Name: LiDAR obstacle boxes
+      Enabled: true
+      Topic:
+        Value: /porter2/classes/boxes
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 2
+    - Class: rviz_default_plugins/PointCloud2
+      Name: HDL32 intensity
+      Enabled: true
+      Topic:
+        Value: /porter2/classes/points
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 1
+      Filter size: 2
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 0
+      Position Transformer: XYZ
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Autocompute Intensity Bounds: false
+      Min Intensity: 0
+      Max Intensity: 100
+      Use rainbow: true
+    - Class: rviz_default_plugins/Axes
+      Name: HDL32 axes
+      Reference Frame: porter_hdl32
+      Length: 2
+      Radius: 0.08
+      Enabled: true
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Sensor view
+      Target Frame: porter_hdl32
+      Angle: 0
+      Scale: 19
+      X: 10
+      Y: 0
+Window Geometry:
+  Width: 1200
+  Height: 900
